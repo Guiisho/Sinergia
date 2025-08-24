@@ -1,0 +1,23 @@
+<div
+  class="card-container"
+  *ngFor="let item of items; let i = index"
+  [style.--i]="i"
+  [class.expanded]="item.expanded"
+>
+  <div class="image-container">
+    <img [src]="item.imagen" [alt]="item.titulo" />
+    <div class="title-overlay">{{ item.titulo }}</div>
+  </div>
+
+  <div class="content-container">
+    <div class="header">
+      <button (click)="toggleExpand(i)" class="toggle-btn">
+        {{ item.expanded ? 'Ocultar' : 'Mostrar' }}
+        <span [class.rotated]="item.expanded">▶</span>
+      </button>
+    </div>
+    <div class="details" *ngIf="item.expanded">
+      <p>{{ item.descripcion }}</p>
+    </div>
+  </div>
+</div>

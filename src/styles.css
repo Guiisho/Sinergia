@@ -1,0 +1,10 @@
+
+body {
+  margin: 0;
+  font-family: 'UnifrakturCook', serif;
+  background-color: #000; /* fallback inmediato */
+  background: linear-gradient(to bottom, rgba(17, 17, 17, 1), rgba(0, 0, 0, 1));
+  animation: backgroundFadeToBlack 2s ease forwards;
+  transition: background 0.5s ease;
+}
+
